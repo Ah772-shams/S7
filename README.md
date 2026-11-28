@@ -1,2 +1,2 @@
 # S7
-According to template 
+Contact form assignment based on the S6 website.

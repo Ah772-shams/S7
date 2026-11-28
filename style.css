@@ -35,6 +35,7 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 1rem;
 }
 
 .logo {
@@ -50,14 +51,15 @@ nav {
 nav ul {
     display: flex;
     flex-wrap: wrap;
+    justify-content: flex-end;
     gap: 2rem;
     list-style: none;
 }
 
 nav a {
     color: var(--dark);
-    font-weight: normal;
     text-decoration: none;
+    font-weight: normal;
 }
 
 nav a[aria-current="page"] {
@@ -163,15 +165,14 @@ h1 {
     margin-bottom: 0.8rem;
 }
 
+.contact-form {
+    display: grid;
+    gap: 1.25rem;
+}
+
 .form-field {
     display: grid;
     gap: 0.4rem;
-    margin-bottom: 1.25rem;
-}
-
-.form-field label,
-.form-field legend {
-    font-weight: bold;
 }
 
 .form-field input,
@@ -179,44 +180,47 @@ h1 {
 .form-field textarea {
     width: 100%;
     min-width: 0;
-    padding: 0.7rem;
+    padding: 0.75rem;
     border: 1px solid #b8b8b8;
     border-radius: 4px;
     font: inherit;
 }
 
 .form-field textarea {
-    min-height: 10rem;
+    min-height: 9rem;
     resize: vertical;
 }
 
-.form-field--radio {
-    padding: 0;
+.contact-method {
     border: 0;
+}
+
+.contact-method legend {
+    margin-bottom: 0.4rem;
+    font-weight: bold;
 }
 
 .radio-option {
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
-    margin: 0.5rem 1rem 0 0;
+    margin-right: 1rem;
 }
 
-.radio-option input {
-    width: auto;
-}
-
-.form-field input:focus,
-.form-field select:focus,
-.form-field textarea:focus {
-    outline: 2px solid var(--primary);
-    outline-offset: 2px;
-}
-
-.form-submit {
+.submit-button {
+    justify-self: start;
+    padding: 0.75rem 1.25rem;
     border: 0;
-    cursor: pointer;
+    border-radius: 6px;
+    background-color: var(--primary);
+    color: var(--light);
     font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: var(--rose);
 }
 
 .card:nth-child(1) {
@@ -241,11 +245,11 @@ footer {
     nav {
         align-items: flex-start;
         flex-direction: column;
-        gap: 0.75rem;
         padding: 1rem 0;
     }
 
     nav ul {
+        justify-content: flex-start;
         gap: 0.5rem 1rem;
     }
 
